@@ -10,7 +10,7 @@ import {
   SheetTrigger,
   SheetTitle,
 } from '@/components/ui/sheet';
-import { Menu } from 'lucide-react';
+import { HelpCircle, Menu } from 'lucide-react';
 import { VisuallyHidden } from '@radix-ui/react-visually-hidden';
 
 export default function Header() {
@@ -68,9 +68,10 @@ export default function Header() {
               <div className="mt-6 flex flex-col gap-6">
                 <Link
                   href="/utama/bantuan"
-                  className="text-lg font-medium text-gray-700 hover:text-orange-500"
+                  className="flex items-center gap-1 text-lg font-medium text-gray-700 hover:text-orange-500"
                 >
                   Bantuan
+                  <HelpCircle size={18} className='text-blue-400'/>
                 </Link>
 
                 <Button
