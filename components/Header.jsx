@@ -18,7 +18,7 @@ export default function Header() {
     <header className="w-full border-b bg-white/80 backdrop-blur supports-[backdrop-filter]:bg-white/60 sticky top-0 z-50">
       <div className="container mx-auto flex items-center justify-between py-4 px-4">
         {/* LEFT */}
-        <div className="flex items-center gap-3">
+        <Link href="/utama" className="flex items-center gap-3">
           <Image
             src={logo}
             alt="logo"
@@ -27,7 +27,7 @@ export default function Header() {
             className="rounded-full object-cover"
           />
           <p className="font-bold text-2xl tracking-tight">Party Destination</p>
-        </div>
+        </Link>
 
         {/* DESKTOP */}
         <nav className="hidden md:flex items-center gap-5">
